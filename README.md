@@ -2,6 +2,9 @@
 
 Classify incoming legal requests, pick the right playbook from your GC AI account, and run a full review against the attached document. Powered by the [GC AI API](https://docs.gc.ai/api-reference/introduction).
 
+<img width="1600" height="2400" alt="image" src="https://github.com/user-attachments/assets/6b585aec-e0bb-4694-a4e8-a56c70b86a4a" />
+
+
 ## Quick start
 
 ```bash
